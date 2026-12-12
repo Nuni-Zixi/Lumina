@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="340" role="img" aria-label="Lumina — Animated Starlight &amp; Aurora Hero Banner">
+  <defs>
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050711" />
+      <stop offset="48%" stop-color="#0D1229" />
+      <stop offset="100%" stop-color="#071324" />
+    </linearGradient>
+
+    <radialGradient id="nebulaViolet" cx="24%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebulaCyan" cx="76%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nebulaRose" cx="55%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#7DD3FC" />
+      <stop offset="72%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+
+    <linearGradient id="auroraRibbon1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="28%" stop-color="#38BDF8" stop-opacity="0.75" />
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="auroraRibbon2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0" />
+      <stop offset="35%" stop-color="#F472B6" stop-opacity="0.65" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="52%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#DDD6FE" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="wideGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+  </defs>
+
+  <!-- Rounded obsidian cosmos frame -->
+  <rect width="1200" height="340" rx="26" fill="url(#skyBg)" />
+  <rect width="1200" height="340" rx="26" fill="url(#nebulaViolet)" />
+  <rect width="1200" height="340" rx="26" fill="url(#nebulaCyan)" />
+  <rect width="1200" height="340" rx="26" fill="url(#nebulaRose)" />
+  <rect x="1" y="1" width="1198" height="338" rx="25" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" />
+
+  <!-- Subtle flowing aurora light streams -->
+  <path d="M -40 245 Q 240 140 540 205 T 1240 135" fill="none" stroke="url(#auroraRibbon1)" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="28 16">
+    <animate attributeName="stroke-dashoffset" from="176" to="0" dur="3.6s" repeatCount="indefinite" />
+  </path>
+  <path d="M -40 275 Q 300 295 620 185 T 1240 225" fill="none" stroke="url(#auroraRibbon2)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="20 14">
+    <animate attributeName="stroke-dashoffset" from="0" to="136" dur="4.2s" repeatCount="indefinite" />
+  </path>
+  <path d="M 180 65 Q 480 120 790 60 T 1230 95" fill="none" stroke="url(#auroraRibbon1)" stroke-width="1.6" stroke-opacity="0.55" stroke-dasharray="14 18">
+    <animate attributeName="stroke-dashoffset" from="128" to="0" dur="5.0s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Twinkling background starfield -->
+  <g fill="#E0F2FE">
+    <circle cx="110" cy="68" r="1.5" opacity="0.7">
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="420" cy="52" r="1.8" opacity="0.6">
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="560" cy="278" r="1.4" opacity="0.5">
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="885" cy="58" r="1.6" opacity="0.7">
+      <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1095" cy="272" r="1.8" opacity="0.65">
+      <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="155" cy="275" r="1.3" opacity="0.55">
+      <animate attributeName="opacity" values="0.25;0.85;0.25" dur="3.7s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Lumina Star Emblem on the Left -->
+  <g transform="translate(230, 170)">
+    <!-- Ambient star aura -->
+    <circle r="74" fill="#8B5CF6" opacity="0.24" filter="url(#wideGlow)">
+      <animate attributeName="r" values="66;80;66" dur="4s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Orbital Liquid Glass rings -->
+    <ellipse rx="84" ry="30" fill="none" stroke="url(#auroraRibbon1)" stroke-width="1.4" stroke-opacity="0.55" transform="rotate(-24)">
+      <animateTransform attributeName="transform" type="rotate" from="-24 0 0" to="336 0 0" dur="18s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse rx="72" ry="26" fill="none" stroke="url(#auroraRibbon2)" stroke-width="1.2" stroke-opacity="0.45" transform="rotate(28)">
+      <animateTransform attributeName="transform" type="rotate" from="28 0 0" to="-332 0 0" dur="14s" repeatCount="indefinite" />
+    </ellipse>
+
+    <!-- Floating radiant 4-point star -->
+    <g filter="url(#softGlow)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="4s" repeatCount="indefinite" />
+      <path d="M 0,-64 C 5,-18 18,-5 64,0 C 18,5 5,18 0,64 C -5,18 -18,5 -64,0 C -18,-5 -5,-18 0,-64 Z" fill="url(#starGrad)" />
+      <path d="M 0,-28 C 2.2,-7 7,-2.2 28,0 C 7,2.2 2.2,7 0,28 C -2.2,7 -7,2.2 -28,0 C -7,-2.2 -2.2,-7 0,-28 Z" fill="#FFFFFF" opacity="0.94" />
+      <!-- Companion mini sparkles -->
+      <path d="M 48,-42 C 49,-36 51,-34 57,-33 C 51,-32 49,-30 48,-24 C 47,-30 45,-32 39,-33 C 45,-34 47,-36 48,-42 Z" fill="#BAE6FD">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite" />
+      </path>
+      <path d="M -46,34 C -45.3,38 -44,39.3 -40,40 C -44,40.7 -45.3,42 -46,46 C -46.7,42 -48,40.7 -52,40 C -48,39.3 -46.7,38 -46,34 Z" fill="#F9A8D4">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
+      </path>
+    </g>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(410, 126)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.8">
+      Lumina
+    </text>
+    <text x="2" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#CBD5E1" letter-spacing="0.3">
+      Where Starlight Meets Velocity · Up to 512 Threads · Built-in sing-box
+    </text>
+
+    <!-- Feature pills -->
+    <g transform="translate(0, 68)">
+      <rect x="0" y="0" width="132" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#7DD3FC" stroke-opacity="0.38" />
+      <text x="66" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#BAE6FD">512 Threads</text>
+
+      <rect x="144" y="0" width="150" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#A78BFA" stroke-opacity="0.42" />
+      <text x="219" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#DDD6FE">sing-box Core</text>
+
+      <rect x="306" y="0" width="142" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#F472B6" stroke-opacity="0.38" />
+      <text x="377" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#FBCFE8">Liquid Glass</text>
+
+      <rect x="460" y="0" width="136" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#34D399" stroke-opacity="0.38" />
+      <text x="528" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#A7F3D0">HTTP · HLS · BT</text>
+    </g>
+  </g>
+</svg>

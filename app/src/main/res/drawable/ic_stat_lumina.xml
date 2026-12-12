@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Outer faceted hexagonal prism frame -->
+    <path
+        android:pathData="M32,7 L48,19 L48,45 L32,57 L16,45 L16,19 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Inner faceted hexagonal prism frame -->
+    <path
+        android:pathData="M32,16 L41.5,23 L41.5,41 L32,48 L22.5,41 L22.5,23 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Top and bottom vertical prism ribs -->
+    <path
+        android:pathData="M32,7 L32,16 M32,48 L32,57"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round" />
+
+    <!-- Primary incoming and refracted light ray -->
+    <path
+        android:pathData="M5,18 L25,33.5 L41.5,33.5 L58,46"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Secondary upper refracted parallel ray -->
+    <path
+        android:pathData="M28,19 L28,29.5 L41.5,29.5 L58,42"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

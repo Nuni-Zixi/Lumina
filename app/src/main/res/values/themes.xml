@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Lumina" parent="android:Theme.Material.NoActionBar" />
+</resources>
